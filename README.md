@@ -17,7 +17,7 @@ hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (clas
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://app.foom.id"><img src="assets/preview-foom.png" alt="FOOM Now preview"></a><br><a href="https://selpina-miranda.vercel.app/foom.html"><b>FOOM Now</b></a><br>the product page where browsing turns into "add to cart"<br><sub><code>next.js · mui · zustand</code></sub></td>
+<td width="50%" valign="top"><a href="https://app.foom.id"><img src="assets/preview-foom.png" alt="FOOM Now preview"></a><br><a href="https://selpina-miranda.vercel.app/foom.html"><b>FOOM Now</b></a><br>an e-commerce ordering app with instant delivery, where i shipped features across the storefront and backend<br><sub><code>next.js · mui · zustand</code></sub></td>
 <td width="50%" valign="top"><a href="https://pena-juara.vercel.app"><img src="assets/preview-pena.png" alt="Pena Juara preview"></a><br><a href="https://selpina-miranda.vercel.app/pena-juara.html"><b>Pena Juara</b></a><br>a learning platform with free and paid lessons, quizzes and certificates<br><sub><code>next.js · supabase · clerk</code></sub></td>
 </tr>
 <tr>
