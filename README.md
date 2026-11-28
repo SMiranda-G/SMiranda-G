@@ -1,4 +1,4 @@
-<img src="assets/banner.jpg" width="100%" alt="hi, i'm miranda. i build things people actually use.">
+<img src="assets/banner-2.jpg" width="100%" alt="hi, i'm miranda. i build things people actually use.">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=900&color=FF4FA3&center=true&vCenter=true&width=520&lines=code+works+%E2%9C%A6+apps+ship+%E2%9C%A6+problems+solved;learning+something+new+every+week;currently+debugging+something%2C+probably" alt="code works ✦ apps ship ✦ problems solved">
