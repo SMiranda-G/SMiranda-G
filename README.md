@@ -22,7 +22,7 @@ hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (clas
 | **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
 | **Lane** | a project management app with boards, lanes and drag-and-drop tasks | next.js · supabase · dnd-kit |
 
-<sub>↑ click a linked one for the whole story</sub>
+<sub>↑ each one has a whole story inside</sub>
 
 ### ✦ my toolbox
 
