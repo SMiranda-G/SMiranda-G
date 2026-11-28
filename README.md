@@ -1,37 +1,27 @@
-<img width="1294" height="342" alt="test" src="https://github.com/user-attachments/assets/5e8614aa-8db5-473e-a2ef-8058a6410328" />
+<p align="center">
+  <a href="https://selpina-miranda.vercel.app/"><img src="assets/header.jpg" width="100%" alt="hi, i'm MIRANDA. i build things people actually use. Full-stack dev, CS @ NUIST class of '26, freelance @ Pena Juara, ex-intern @ FOOM."></a>
+  <img src="assets/marquee.jpg" width="100%" alt="code works ✦ apps ship ✦ problems solved">
+</p>
 
-<div style="text-align: justify;">
+<img src="assets/title-work.jpg" width="100%" alt="the work. click one, there's a whole story inside">
 
-# Hi!, I'm Miranda
+<a href="https://selpina-miranda.vercel.app/pena-juara.html"><img src="assets/card-pena.jpg" width="100%" alt="Pena Juara: a learning platform with free and paid courses, quizzes, certificates and progress tracking. Next.js, Supabase, Clerk, Tailwind."></a>
+<a href="https://selpina-miranda.vercel.app/pena-admin.html"><img src="assets/card-admin.jpg" width="100%" alt="Pena Admin: teacher-only admin to build courses and set prices with bundles and discounts. TanStack Query, dnd-kit."></a>
+<a href="https://selpina-miranda.vercel.app/foom.html"><img src="assets/card-foom.jpg" width="100%" alt="FOOM Now: e-commerce product page, cart logic and search. 54 merged pull requests across 6 repos."></a>
+<a href="https://selpina-miranda.vercel.app/abroad.html"><img src="assets/card-abroad.jpg" width="100%" alt="Abroad with Pena: landing page for a study and work abroad agency. HTML, CSS, vanilla JS."></a>
 
-I'm an **aspiring Software Engineer** who's passionate about building things that actually work. I started with JavaScript and React, fell in love with creating interactive UIs, and now I'm pushing myself to understand the full picture — from database design to API development.
+<img src="assets/title-stack.jpg" width="100%" alt="my sticker sheet. the tools I reach for">
+<img src="assets/stack.jpg" width="100%" alt="Shipped with Next.js, Supabase, Tailwind CSS, Vercel, React, JavaScript, TypeScript, PostgreSQL, Node.js. Also Express.js, TanStack Query, Zustand, MUI, Sequelize, Zod, Joi, Clerk, NextAuth, MongoDB, MySQL, Socket.IO, i18next, Vitest, shadcn/ui, dnd-kit, Git.">
 
-> 💡 **Currently diving deeper into:** TypeScript, Docker, and system design patterns. *I've started containerizing my applications with Docker to better understand deployment workflows and am excited to apply these skills in a professional environment.*
+<img src="assets/about.jpg" width="100%" alt="the human behind the commits. Computer Science graduate of NUIST, class of 2026. Interned at FOOM, now a freelance full-stack developer at Pena Juara.">
 
-I'd rather build something real than pretend I know everything. Always open to feedback, code reviews, and learning from people who know more than m
-#
-### 🎓 Education
+<p align="center">
+  <a href="mailto:selpinamiranda@gmail.com"><img src="assets/contact.jpg" width="100%" alt="got a team that ships? let's build something. selpinamiranda@gmail.com"></a>
+</p>
 
-**Nanjing University Of Information Science and Technology**  
-*Bachelor's in Computer Science [2022 - 2026]*
-<br>
-**Relevant coursework:** Software Engineering, Object-Oriented Analysis & Design, Data Structures & Algorithm, Database Fundamentals & Systems, Database System & Application, Operating System, Computer Networks, Web Programming Design, Python Programming, Programming Language Foundations (Java) I, Software Project Training, Compiler Theory.
-</div>
-
----
-
-## 📫 Let's Connect!
-
-I'm actively looking for **Junior Software Engineer** or **Frontend/Full-Stack Developer** roles where I can contribute meaningfully, learn from senior engineers, and build products that make a difference.
-
-**I bring:**
-- ✅ decent JavaScript/React skills and modern UI/UX sensibilities
-- ✅ A growth mindset and openness to feedback
-- ✅ Solid understanding of databases, API design, and real-time communication
-- ✅ Willingness to step outside my comfort zone and learn new technologies
-
-**Open to:** Full-time roles, internships, or collaborative open-source contributions.
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/selpina-miranda-848b35356/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-black?style=flat&logo=vercel&logoColor=white)](https://portfolio-pi-opal-xgp5kzkls3.vercel.app/)
-[![Email](https://img.shields.io/badge/-Email-red?style=flat&logo=gmail&logoColor=white)](mailto:selpinamiranda@gmail.com)
+<p align="center">
+  <a href="https://selpina-miranda.vercel.app/cv.pdf"><img src="assets/btn-cv.png" height="52" alt="download CV"></a>&nbsp;
+  <a href="https://selpina-miranda.vercel.app/"><img src="assets/btn-portfolio.png" height="52" alt="portfolio"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/selpina-miranda-848b35356/"><img src="assets/btn-linkedin.png" height="52" alt="LinkedIn"></a>&nbsp;
+  <a href="mailto:selpinamiranda@gmail.com"><img src="assets/btn-email.png" height="52" alt="email me"></a>
+</p>
