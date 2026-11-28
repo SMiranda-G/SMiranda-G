@@ -1,27 +1,42 @@
-<p align="center">
-  <a href="https://selpina-miranda.vercel.app/"><img src="assets/header.jpg" width="100%" alt="hi, i'm MIRANDA. i build things people actually use. Full-stack dev, CS @ NUIST class of '26, freelance @ Pena Juara, ex-intern @ FOOM."></a>
-  <img src="assets/marquee.jpg" width="100%" alt="code works ✦ apps ship ✦ problems solved">
-</p>
-
-<img src="assets/title-work.jpg" width="100%" alt="the work. click one, there's a whole story inside">
-
-<a href="https://selpina-miranda.vercel.app/pena-juara.html"><img src="assets/card-pena.jpg" width="100%" alt="Pena Juara: a learning platform with free and paid courses, quizzes, certificates and progress tracking. Next.js, Supabase, Clerk, Tailwind."></a>
-<a href="https://selpina-miranda.vercel.app/pena-admin.html"><img src="assets/card-admin.jpg" width="100%" alt="Pena Admin: teacher-only admin to build courses and set prices with bundles and discounts. TanStack Query, dnd-kit."></a>
-<a href="https://selpina-miranda.vercel.app/foom.html"><img src="assets/card-foom.jpg" width="100%" alt="FOOM Now: e-commerce product page, cart logic and search. 54 merged pull requests across 6 repos."></a>
-<a href="https://selpina-miranda.vercel.app/abroad.html"><img src="assets/card-abroad.jpg" width="100%" alt="Abroad with Pena: landing page for a study and work abroad agency. HTML, CSS, vanilla JS."></a>
-
-<img src="assets/title-stack.jpg" width="100%" alt="my sticker sheet. the tools I reach for">
-<img src="assets/stack.jpg" width="100%" alt="Shipped with Next.js, Supabase, Tailwind CSS, Vercel, React, JavaScript, TypeScript, PostgreSQL, Node.js. Also Express.js, TanStack Query, Zustand, MUI, Sequelize, Zod, Joi, Clerk, NextAuth, MongoDB, MySQL, Socket.IO, i18next, Vitest, shadcn/ui, dnd-kit, Git.">
-
-<img src="assets/about.jpg" width="100%" alt="the human behind the commits. Computer Science graduate of NUIST, class of 2026. Interned at FOOM, now a freelance full-stack developer at Pena Juara.">
+<img src="assets/banner.jpg" width="100%" alt="hi, i'm miranda. i build things people actually use.">
 
 <p align="center">
-  <a href="mailto:selpinamiranda@gmail.com"><img src="assets/contact.jpg" width="100%" alt="got a team that ships? let's build something. selpinamiranda@gmail.com"></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=900&color=FF4FA3&center=true&vCenter=true&width=520&lines=code+works+%E2%9C%A6+apps+ship+%E2%9C%A6+problems+solved;i'd+rather+build+it+than+read+about+it;currently+debugging+something%2C+probably" alt="code works ✦ apps ship ✦ problems solved">
 </p>
 
-<p align="center">
-  <a href="https://selpina-miranda.vercel.app/cv.pdf"><img src="assets/btn-cv.png" height="52" alt="download CV"></a>&nbsp;
-  <a href="https://selpina-miranda.vercel.app/"><img src="assets/btn-portfolio.png" height="52" alt="portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/selpina-miranda-848b35356/"><img src="assets/btn-linkedin.png" height="52" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:selpinamiranda@gmail.com"><img src="assets/btn-email.png" height="52" alt="email me"></a>
+### ✦ about me
+
+hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (class of '26, excellence scholarship). i'd rather build the real thing than read about it, and i care about the little stuff that makes a product feel finished: a price breakdown that adds up, a search that forgives typos, a page that's still fast on a phone.
+
+- 📚 **now:** freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
+- 🛒 **before:** software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
+- 🌱 **learning:** docker and system design
+- 🌏 **based:** nanjing → anywhere
+
+### ✦ things i've shipped
+
+| | what it is | made with |
+| :-- | :-- | :-- |
+| 🍋 **[Pena Juara](https://selpina-miranda.vercel.app/pena-juara.html)** | a learning platform with free and paid lessons, quizzes and certificates | next.js · supabase · clerk |
+| 🫐 **[Pena Admin](https://selpina-miranda.vercel.app/pena-admin.html)** | where teachers build courses and set prices, no developer needed | next.js · tanstack query · dnd-kit |
+| 🍉 **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
+| 💙 **[Abroad with Pena](https://selpina-miranda.vercel.app/abroad.html)** | a landing page for a study and work abroad agency | html · css · vanilla js |
+
+<sub>↑ each one has a whole story inside</sub>
+
+### ✦ my toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,nodejs,express,postgres,supabase,mongodb,tailwind,materialui,vercel,git&perline=13" alt="Next.js, React, TypeScript, JavaScript, Node.js, Express, PostgreSQL, Supabase, MongoDB, Tailwind CSS, MUI, Vercel, Git">
 </p>
+
+<sub>also in the toolbox: tanstack query · zustand · sequelize · zod · joi · clerk · nextauth · socket.io · i18next · vitest · shadcn/ui · dnd-kit</sub>
+
+### ✦ say hi
+
+got a team that ships? let's build something.
+
+[![portfolio](https://img.shields.io/badge/✦_portfolio-ff4fa3?style=for-the-badge&logo=vercel&logoColor=141414)](https://selpina-miranda.vercel.app/)
+[![linkedin](https://img.shields.io/badge/linkedin-bfe0f5?style=for-the-badge&logo=linkedin&logoColor=141414)](https://www.linkedin.com/in/selpina-miranda-848b35356/)
+[![email](https://img.shields.io/badge/say_hi-d6f15a?style=for-the-badge&logo=gmail&logoColor=141414)](mailto:selpinamiranda@gmail.com)
+[![cv](https://img.shields.io/badge/↓_download_cv-2f39e6?style=for-the-badge&logo=readdotcv&logoColor=white)](https://selpina-miranda.vercel.app/cv.pdf)
