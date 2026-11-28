@@ -11,7 +11,7 @@ hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (clas
 - 📚 **now:** freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
 - 🛒 **before:** software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
 - 🌱 **learning:** docker and system design
-- 🌏 **based:** nanjing → anywhere
+- 📍 **based:** jakarta, indonesia · graduated from NUIST in nanjing, china
 
 ### ✦ things i've shipped
 
