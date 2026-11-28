@@ -1,12 +1,12 @@
 <img src="assets/banner.jpg" width="100%" alt="hi, i'm miranda. i build things people actually use.">
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=900&color=FF4FA3&center=true&vCenter=true&width=520&lines=code+works+%E2%9C%A6+apps+ship+%E2%9C%A6+problems+solved;i'd+rather+build+it+than+read+about+it;currently+debugging+something%2C+probably" alt="code works ✦ apps ship ✦ problems solved">
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=17&duration=2600&pause=900&color=FF4FA3&center=true&vCenter=true&width=520&lines=code+works+%E2%9C%A6+apps+ship+%E2%9C%A6+problems+solved;learning+something+new+every+week;currently+debugging+something%2C+probably" alt="code works ✦ apps ship ✦ problems solved">
 </p>
 
 ### ✦ about me
 
-hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (class of '26, excellence scholarship). i'd rather build the real thing than read about it, and i care about the little stuff that makes a product feel finished: a price breakdown that adds up, a search that forgives typos, a page that's still fast on a phone.
+hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (class of '26, excellence scholarship). i care about the little stuff that makes a product feel finished: a price breakdown that adds up, a search that forgives typos, a page that's still fast on a phone.
 
 - 📚 **now:** freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
 - 🛒 **before:** software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
