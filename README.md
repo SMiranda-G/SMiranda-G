@@ -20,8 +20,9 @@ hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (clas
 | **[Pena Juara](https://selpina-miranda.vercel.app/pena-juara.html)** | a learning platform with free and paid lessons, quizzes and certificates | next.js · supabase · clerk |
 | **[Pena Admin](https://selpina-miranda.vercel.app/pena-admin.html)** | where teachers build courses and set prices, no developer needed | next.js · tanstack query · dnd-kit |
 | **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
+| **Lane** | a project management app with boards, lanes and drag-and-drop tasks | next.js · supabase · dnd-kit |
 
-<sub>↑ each one has a whole story inside</sub>
+<sub>↑ click a linked one for the whole story</sub>
 
 ### ✦ my toolbox
 
