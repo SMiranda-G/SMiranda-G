@@ -8,7 +8,7 @@
 
 hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (class of '26, excellence scholarship). i care about the little stuff that makes a product feel finished: a price breakdown that adds up, a search that forgives typos, a page that's still fast on a phone.
 
-- `now` &nbsp; freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
+- `now` &nbsp; freelance full-stack dev
 - `before` &nbsp; software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
 - `learning` &nbsp; docker and system design
 - `based` &nbsp; jakarta, indonesia · graduated from NUIST in nanjing, china
