@@ -8,19 +8,19 @@
 
 hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (class of '26, excellence scholarship). i care about the little stuff that makes a product feel finished: a price breakdown that adds up, a search that forgives typos, a page that's still fast on a phone.
 
-- 📚 **now:** freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
-- 🛒 **before:** software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
-- 🌱 **learning:** docker and system design
-- 📍 **based:** jakarta, indonesia · graduated from NUIST in nanjing, china
+- `now` &nbsp; freelance full-stack dev at **Pena Juara**, building their learning platform and teacher admin
+- `before` &nbsp; software engineer intern at **FOOM**, 54 merged pull requests across 6 repos
+- `learning` &nbsp; docker and system design
+- `based` &nbsp; jakarta, indonesia · graduated from NUIST in nanjing, china
 
 ### ✦ things i've shipped
 
 | | what it is | made with |
 | :-- | :-- | :-- |
-| 🍋 **[Pena Juara](https://selpina-miranda.vercel.app/pena-juara.html)** | a learning platform with free and paid lessons, quizzes and certificates | next.js · supabase · clerk |
-| 🫐 **[Pena Admin](https://selpina-miranda.vercel.app/pena-admin.html)** | where teachers build courses and set prices, no developer needed | next.js · tanstack query · dnd-kit |
-| 🍉 **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
-| 💙 **[Abroad with Pena](https://selpina-miranda.vercel.app/abroad.html)** | a landing page for a study and work abroad agency | html · css · vanilla js |
+| **[Pena Juara](https://selpina-miranda.vercel.app/pena-juara.html)** | a learning platform with free and paid lessons, quizzes and certificates | next.js · supabase · clerk |
+| **[Pena Admin](https://selpina-miranda.vercel.app/pena-admin.html)** | where teachers build courses and set prices, no developer needed | next.js · tanstack query · dnd-kit |
+| **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
+| **[Abroad with Pena](https://selpina-miranda.vercel.app/abroad.html)** | a landing page for a study and work abroad agency | html · css · vanilla js |
 
 <sub>↑ each one has a whole story inside</sub>
 
