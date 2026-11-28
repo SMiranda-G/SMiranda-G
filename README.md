@@ -15,12 +15,16 @@ hi! i'm miranda, a full-stack dev and computer science grad from **NUIST** (clas
 
 ### ✦ things i've shipped
 
-| | what it is | made with |
-| :-- | :-- | :-- |
-| **[FOOM Now](https://selpina-miranda.vercel.app/foom.html)** | the product page where browsing turns into "add to cart" | next.js · mui · zustand |
-| **[Pena Juara](https://selpina-miranda.vercel.app/pena-juara.html)** | a learning platform with free and paid lessons, quizzes and certificates | next.js · supabase · clerk |
-| **[Pena Admin](https://selpina-miranda.vercel.app/pena-admin.html)** | where teachers build courses and set prices, no developer needed | next.js · tanstack query · dnd-kit |
-| **Lane** | a project management app with boards, lanes and drag-and-drop tasks | next.js · supabase · dnd-kit |
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://app.foom.id"><img src="assets/preview-foom.png" alt="FOOM Now preview"></a><br><a href="https://selpina-miranda.vercel.app/foom.html"><b>FOOM Now</b></a><br>the product page where browsing turns into "add to cart"<br><sub><code>next.js · mui · zustand</code></sub></td>
+<td width="50%" valign="top"><a href="https://pena-juara.vercel.app"><img src="assets/preview-pena.png" alt="Pena Juara preview"></a><br><a href="https://selpina-miranda.vercel.app/pena-juara.html"><b>Pena Juara</b></a><br>a learning platform with free and paid lessons, quizzes and certificates<br><sub><code>next.js · supabase · clerk</code></sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://selpina-miranda.vercel.app/pena-admin.html"><img src="assets/preview-admin.png" alt="Pena Admin preview"></a><br><a href="https://selpina-miranda.vercel.app/pena-admin.html"><b>Pena Admin</b></a><br>where teachers build courses and set prices, no developer needed<br><sub><code>next.js · tanstack query · dnd-kit</code></sub></td>
+<td width="50%" valign="middle" align="center"><b>Lane</b><br>a project management app with boards, lanes and drag-and-drop tasks<br><sub><code>next.js · supabase · dnd-kit</code></sub></td>
+</tr>
+</table>
 
 <sub>↑ each one has a whole story inside</sub>
 
